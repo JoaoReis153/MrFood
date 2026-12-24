@@ -136,6 +136,14 @@
         {
           "type": "arrow",
           "id": "client__kong"
+        },
+        {
+          "id": "kong__review",
+          "type": "arrow"
+        },
+        {
+          "id": "kong__payment",
+          "type": "arrow"
         }
       ],
       "updated": 1793138465794,
@@ -170,13 +178,13 @@
       "updated": 1793138457125,
       "link": null,
       "locked": false,
-      "text": "Kong Gatway\nJWT verify · HTTP → gRPC",
+      "text": "Kong Gateway\nJWT verify · HTTP → gRPC",
       "fontSize": 16,
       "fontFamily": 2,
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "kong",
-      "originalText": "Kong Gatway\nJWT verify · HTTP → gRPC",
+      "originalText": "Kong Gateway\nJWT verify · HTTP → gRPC",
       "lineHeight": 1.25,
       "baseline": 16,
       "index": "a3",
@@ -666,6 +674,10 @@
         {
           "type": "arrow",
           "id": "restaurant__review"
+        },
+        {
+          "id": "kong__review",
+          "type": "arrow"
         }
       ],
       "updated": 1793138096147,
@@ -844,6 +856,10 @@
         {
           "type": "arrow",
           "id": "payment__stripe"
+        },
+        {
+          "id": "kong__payment",
+          "type": "arrow"
         }
       ],
       "updated": 1793138096147,
@@ -3021,6 +3037,132 @@
       "autoResize": false,
       "labelPosition": null,
       "baseFontSize": null
+    },
+    {
+      "id": "kong__review",
+      "type": "arrow",
+      "x": 475,
+      "y": 131.6,
+      "width": 85,
+      "height": 382.4,
+      "angle": 0,
+      "strokeColor": "#6741d9",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1390851128,
+      "version": 1,
+      "versionNonce": 647892279,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1793138457125,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0.0
+        ],
+        [
+          0,
+          308.4
+        ],
+        [
+          85,
+          382.4
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "mode": "orbit",
+        "elementId": "kong",
+        "fixedPoint": [
+          0.3965,
+          1
+        ]
+      },
+      "endBinding": {
+        "mode": "orbit",
+        "elementId": "review",
+        "fixedPoint": [
+          0.2353,
+          0
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "index": "ayG",
+      "created": null,
+      "moveMidPointsWithElement": false
+    },
+    {
+      "id": "kong__payment",
+      "type": "arrow",
+      "x": 215,
+      "y": 131.6,
+      "width": 197,
+      "height": 582.4,
+      "angle": 0,
+      "strokeColor": "#6741d9",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1695753998,
+      "version": 1,
+      "versionNonce": 207388624,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1793138457125,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0.0
+        ],
+        [
+          0,
+          508.4
+        ],
+        [
+          197,
+          582.4
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "mode": "orbit",
+        "elementId": "kong",
+        "fixedPoint": [
+          0.1816,
+          1
+        ]
+      },
+      "endBinding": {
+        "mode": "orbit",
+        "elementId": "payment",
+        "fixedPoint": [
+          0.1294,
+          0
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "index": "ayV",
+      "created": null,
+      "moveMidPointsWithElement": false
     }
   ],
   "appState": {
